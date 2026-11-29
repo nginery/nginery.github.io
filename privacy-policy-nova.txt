@@ -1,6 +1,6 @@
 
 Privacy Policy — Nova Bricks
-Last Updated: November 15, 2026
+Last Updated: November 29, 2026
 
 1. General
 Nova Bricks (the “App”) is a brick-breaker arcade game published under the package name com.novabricks.game. This Privacy Policy explains how the App processes data.
@@ -8,13 +8,13 @@ Nova Bricks (the “App”) is a brick-breaker arcade game published under the p
 2. Data We Collect
 Local game progress, settings, and preferences: Unlocked chapters, stars, best score, saved games, language, and sound settings are stored only on your device. The App has no user accounts and does not send this data to our servers.
 Advertising ID and device- or advertising-related technical data: Processed by Google AdMob to display advertisements: full-screen ads between chapters, and optional rewarded ads (for example, to continue after a game over).
-Usage analytics: Information such as level starts, level results, chapter completions, and app sessions, together with basic device information (such as device model, operating system version, and app version) and an app instance identifier, collected through Google Analytics for Firebase. Analytics does not collect the advertising ID, and this data is not used for advertising.
+Usage analytics: Information such as level starts, level results, chapter completions, and app sessions, together with basic device information (such as device model, operating system version, and app version) and an app instance identifier, collected through Google Analytics for Firebase. Where you have consented (or where consent is not required by law), Analytics also collects the advertising ID and shares selected events (for example, finishing the first chapter) with Google Ads so we can measure how well our own advertising of the App works. If you decline in the consent form, these advertising signals stay off.
 Crash and error reports: When the App crashes or hits an error, a report with technical details (such as the error message and stack trace, the level being played, device model, operating system version, app version, and an installation identifier) is collected through Firebase Crashlytics.
 Consent choices: Your privacy and ad consent choices are collected and stored through Google's User Messaging Platform (UMP), where required by law (for example, in the EEA, the UK, and certain US states).
 The App does not collect your name, email address, precise location, contacts, or other personal information.
 
 3. How We Use Data
-We use data to save your game progress and settings on your device, understand how the game is played so we can improve levels and difficulty, find and fix crashes and errors, show advertisements, and ask for and respect your consent choices for advertising.
+We use data to save your game progress and settings on your device, understand how the game is played so we can improve levels and difficulty, find and fix crashes and errors, show advertisements, measure the results of our own advertising campaigns for the App, and ask for and respect your consent choices for advertising.
 
 4. Third-Party Services
 The App uses the following third-party services:
